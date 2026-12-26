@@ -253,6 +253,14 @@ p{
 	font-weight:400;
 	font-size:14px;
 }
+.banner .btn2 a{
+	background:rgba(255,255,255,0.85);
+	color:#1a5a96;
+}
+.banner .btn2 a:hover{
+	background:#358AD9;
+	color:#fff;
+}
 /**************DOMAIN SECTION*****************/
 .domaincon{
 	background:url(../images/banner_pattren.png) rgba(0,0,0,0.4);
@@ -519,6 +527,9 @@ background-color: #e98a2f;
 	float:left;
 	
 	margin:0 0 20px 0;
+}
+.feature_tabs > .feature_row{
+	width:100%;
 }
 .feature_tabs > div:last-child{
 	margin-bottom:0;

@@ -120,7 +120,8 @@ aside.menubox {
 .badge{margin-left: 6px
 }
 
-.badge-new{background-color: #49b512
+.badge-new{background-color: #2e7d0b;
+	color: #fff
 }
 
 .badge-primary{background-color: #123cb5
